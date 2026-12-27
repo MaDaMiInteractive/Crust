@@ -89,4 +89,4 @@ Original contribution licensed under Apache 2.0 (see repository `LICENSING.md`).
 
 ## AI Assistance Disclosure
 
-Drafted, strengthened, and locally verified with AI coding assistance (Antigravity); reviewed before submission.
+Drafted, strengthened, and locally verified with AI coding assistance; reviewed before submission.
